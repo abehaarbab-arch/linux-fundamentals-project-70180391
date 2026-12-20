@@ -1,13 +1,72 @@
-<!doctype html><html><head><meta charset="utf-8"><title>Home</title><link rel="stylesheet" href="style.css"></head><body>
-<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav>
-<h1>Abeeha Arbab — Robotics &amp; AI Portfolio</h1>
-<p>Future robotics and AI engineer focused on embedded systems, Linux automation, and cloud deployment.</p>
-<img src="images/banner.svg" alt="Robotics Banner" width="240">
-<h2>Skills</h2>
-<table><tr><th>Skill</th><th>Level</th></tr>
-<tr><td>Linux &amp; Bash</td><td>Intermediate</td></tr>
-<tr><td>Docker &amp; nginx</td><td>Beginner</td></tr>
-<tr><td>Git</td><td>Intermediate</td></tr>
-<tr><td>Python</td><td>Advanced</td></tr>
-<tr><td>C++ / KiCad</td><td>Intermediate</td></tr></table>
-</body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abeeha Arbab — Robotics & AI Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <div class="subtitle">Welcome to my universe</div>
+        <h1>Abeeha<br>Arbab</h1>
+        <div class="role">Robotics &amp; AI Engineer</div>
+        <p>
+          BS Robotics and AI student at The University of Lahore.
+          Building intelligent systems, embedded robotics, Linux automation,
+          and cloud deployments.
+        </p>
+
+        <div class="btn-group">
+          <a href="projects.html" class="btn btn-primary">See Projects &rarr;</a>
+          <a href="contact.html" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-badge">
+        <svg viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00e5ff"/>
+              <stop offset="100%" stop-color="#a855f7"/>
+            </linearGradient>
+          </defs>
+          <polygon points="130,12 232,71 232,189 130,248 28,189 28,71"
+                   fill="rgba(15,23,42,0.9)" stroke="url(#neon)" stroke-width="5"/>
+          <polygon points="130,28 218,79 218,181 130,232 42,181 42,79"
+                   fill="none" stroke="rgba(0,229,255,0.35)" stroke-width="1.5"/>
+          <circle cx="130" cy="130" r="52" fill="none" stroke="url(#neon)" stroke-width="3" stroke-dasharray="10 6"/>
+          <text x="130" y="142" text-anchor="middle" fill="#ffffff"
+                font-size="42" font-weight="900" font-family="Segoe UI, sans-serif">AA</text>
+          <text x="130" y="168" text-anchor="middle" fill="#00e5ff"
+                font-size="11" font-weight="700" letter-spacing="3"
+                font-family="Segoe UI, sans-serif">AI • ROBOTICS</text>
+        </svg>
+      </div>
+    </section>
+
+    <section style="margin-top: 32px;">
+      <div class="section-title">Skills</div>
+      <div class="skills-row">
+        <span class="skill-chip">Linux</span>
+        <span class="skill-chip">Bash</span>
+        <span class="skill-chip">Git</span>
+        <span class="skill-chip">Docker</span>
+        <span class="skill-chip">Python</span>
+        <span class="skill-chip">C++</span>
+        <span class="skill-chip">KiCad</span>
+        <span class="skill-chip">AI &amp; Robotics</span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
